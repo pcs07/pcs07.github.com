@@ -25,7 +25,7 @@ section { margin-top: 36px; }
 article { border-top: 1px solid var(--line); padding: 20px 0; }
 article p { margin-top: 6px; font-size: 14px; line-height: 1.5; }
 .meta { color: var(--grey); }
-.meta strong { color: var(--ink); }
+.award { width: 1.1em; height: 1.1em; margin-right: 2px; vertical-align: -0.18em; }
 @media (min-width: 800px) {
   body { font-size: 20px; }
   .page { padding-top: 72px; padding-bottom: 96px; }

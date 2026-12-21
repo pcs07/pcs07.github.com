@@ -1,106 +1,54 @@
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>
-	</title>
-	<link href="https://fonts.googleapis.com/css2?family=Muli:wght@300;500;700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="css/css.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prakash Shukla</title>
+  <meta name="description" content="Prakash Shukla, Assistant Professor of Interaction Design at the University of Kansas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<div class="sidenav">
-		<a href = "index.html"> 
-			<img class="logo" src="images/logo.png" alt="Prakash Logo">
-		</a>
-		<div class="sidenav-links">
-			<div class="sidenav-button"><a href = "about.html"> About </a></div>
-			<div class="sidenav-button"><a href = "education.html"> Education </a></div>
-			<div class="sidenav-button"><a href = "resume.html"> Resume </a></div>
-			<div class="sidenav-contacts">
-				<b>Contact </b>
-				<ul>
-					<li><img src="images/mail.png" alt="Mail Icon"> shukla37@purdue.edu</li>
-					<li><img src="images/phone.png" alt="Phone Icon"> +1 765 409 9897</li>
-				</ul>
-			</div>
-			<div class="sidenav-projects">
-				<div class="sidenav-project-padding"><b>Projects</b> </div>
-				<div class="sidenav-button padding"><a href = "securitymigration.html"> Cisco’s Security Migration </a></div>
-				<div class="sidenav-button"><a href = "enroot.html"> Enroot </a></div>
-				<div class="sidenav-button"><a href = "fitbit.html"> Fitbit </a></div>
-			</div>
-		</div>
-		<div class="sidenav-footer"> Designed and Coded with <img src="images/love.png" alt="Love"> by Prakash </div>
-	</div>
-	<div class="main">
-		<div class="main-intro">
-			<p> Hello <img src="images/hello.png" alt="Hello"> there, I'm </p>
-			<h1>Prakash Shukla</h1>
-			<p1>A designer with a curious mind!</p1>
-		</div>
-
-		<div class="main-icons">
-			<span > <img src="images/designer.png" alt="Designer" class="intro-icon-1"></span>
-			<span > <img src="images/developer.png" alt="Front-End Developer" class="intro-icon-2"></span>
-			<span > <img src="images/dataviz.png" alt="Data-Visualizer" class="intro-icon-3"></span>
-			<span > <img src="images/talk.png" alt="Love to talk" class="intro-icon-4"></span>
-			<span > <img src="images/nature.png" alt="Nature Lover" class="intro-icon-5"></span>
-			<!-- <div id="info_change"> </div> -->
-		</div>
-		<br> <br><br>
-
-		<!-- <div class="main-icons-text"> UX Designer, Front-End Developer, Data Visualizer, Communicator, Nature Lover 
-		</div>  -->
-
-		<hr class="hr-1">
-
-		<h3> Projects </h3>
-
-		<div class="projects">
-			<img class=project_thumb src="images/p1/thumbnail.png" alt="P1 Thumbnail"> <br>
-			<span>Interaction Design</span> <span>Agile Process</span>
-			<h3> Cisco's Security Migration </h3>
-			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-			<a href="securitymigration.html"> Read the story <img src="images/arrow.png" alt="Read"> </a>
-		</div>
-
-		<hr class="hr-2">
-
-		<div class="projects">
-			<img class=project_thumb src="images/p2/thumbnail.png" alt="P1 Thumbnail"> <br>
-			<span>College Project</span> <span>IIT Guwahati</span>
-			<h3> Enroot </h3>
-			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-			<a href="enroot.html"> Read the story <img src="images/arrow.png" alt="Read"> </a>
-		</div>
-
-		<hr class="hr-2">
-
-		<div class="projects">
-			<img class=project_thumb src="images/p3/thumbnail.png" alt="P1 Thumbnail"> <br>
-			<span>College Project</span> <span>Purdue University</span>
-			<h3> Fitbit </h3>
-			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-			<a href="fitbit.html"> Read the story <img src="images/arrow.png" alt="Read"> </a>
-		</div>
-
-		<div class="footer"> 
-			<p>What to talk? Please contact me at prakashshukla7@gmail.com </p>
-		</div>
-
-	</div>
+<div class="page">
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">About</a>
+    <a href="publications.html">Publications</a>
+    <a href="teaching.html">Teaching</a>
+  </nav>
+  <main>
+    <h1>Prakash Shukla.</h1>
+    <p>PhD, Human–Computer Interaction<br>Assistant Professor, University of Kansas</p>
+    <p class="statement">My research explores how designers think, make decisions, and navigate the evolving relationship between people, technology, and information.</p>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=o_wgoxYAAAAJ&amp;hl=en"><span>Google Scholar</span><span aria-hidden="true">↗</span></a>
+      <!-- Add your CV as cv.pdf next to this file, then remove the comment marks around the next line.
+      <a href="cv.pdf"><span>CV</span><span aria-hidden="true">↗</span></a>
+      -->
+      <span class="email">shukla [at] ku [dot] edu</span>
+    </div>
+    <section>
+      <h2>Recent Publications</h2>
+      <div class="list">
+      <article>
+        <h3><a href="https://arxiv.org/pdf/2608.08274">Situatedness in Visualization Design: Making Unresolved Work Actionable&nbsp;<span aria-hidden="true">↗</span></a></h3>
+        <p>PC&nbsp;Parsons, <strong>P&nbsp;Shukla</strong>, P&nbsp;Bui, S&nbsp;Agrawal, A&nbsp;Baigelenov</p>
+        <p class="meta">IEEE Transactions on Visualization and Computer Graphics · 2026</p>
+      </article>
+      <article>
+        <h3><a href="https://arxiv.org/pdf/2508.07058v1">Beyond Problem Solving: Framing and Problem–Solution Co-Evolution in Data Visualization Design&nbsp;<span aria-hidden="true">↗</span></a></h3>
+        <p>PC&nbsp;Parsons, <strong>P&nbsp;Shukla</strong></p>
+        <p class="meta">IEEE Transactions on Visualization and Computer Graphics · 2026</p>
+      </article>
+      <article>
+        <h3>Evidence of Framing</h3>
+        <p><strong>P&nbsp;Shukla</strong>, PC&nbsp;Parsons</p>
+        <p class="meta">VISCOMM · 2025</p>
+      </article>
+      </div>
+    </section>
+  </main>
+</div>
 </body>
-<!-- <script>
-	var text = ["UX Designer", "Hi", "Sup dude"];
-	var counter = 0;
-	var elem = document.getElementById("info_change");
-	var inst = setInterval(change, 4000);
-
-	function change() {
-	  elem.innerHTML = text[counter];
-	  counter++;
-	  if (counter >= text.length) {
-	    counter = 0;
-    // clearInterval(inst); // uncomment this if you want to stop refreshing after one cycle
-  }
-}
-</script> -->
 </html>

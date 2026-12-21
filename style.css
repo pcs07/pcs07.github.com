@@ -26,6 +26,11 @@ article { border-top: 1px solid var(--line); padding: 20px 0; }
 article p { margin-top: 6px; font-size: 14px; line-height: 1.5; }
 .meta { color: var(--grey); }
 .award { width: 1.1em; height: 1.1em; margin-right: 2px; vertical-align: -0.18em; }
+.photo { display: block; width: 132px; height: 132px; margin-bottom: 22px; border-radius: 12px; object-fit: cover; }
+.pub h3 { font-size: 16px; font-weight: 500; font-style: italic; line-height: 1.5; letter-spacing: 0; }
+.pub h3 a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.pub h3 a:hover { color: var(--blue); }
+.pub .meta { color: var(--ink); font-style: italic; }
 @media (min-width: 800px) {
   body { font-size: 20px; }
   .page { padding-top: 72px; padding-bottom: 96px; }
@@ -34,6 +39,8 @@ article p { margin-top: 6px; font-size: 14px; line-height: 1.5; }
   h1 { font-size: 44px; }
   h2 { font-size: 20px; }
   h3 { font-size: 19px; }
+  .pub h3 { font-size: 18px; }
+  .photo { width: 148px; height: 148px; }
   article { padding: 22px 0; }
   article p, .sub { font-size: 16px; }
 }
